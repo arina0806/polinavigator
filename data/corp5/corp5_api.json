@@ -1,0 +1,985 @@
+{
+  "building": "5 корпус",
+  "floors": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "start_node": "entrance_main",
+  "rooms": {
+    "5104": "room_5104",
+    "5105A": "room_5105A",
+    "5101": "room_5101",
+    "5106": "room_5106",
+    "5107": "room_5107",
+    "5109": "room_5109",
+    "5206": "room_5206",
+    "5209": "room_5209",
+    "5204": "room_5204",
+    "5201": "room_5201",
+    "5208": "room_5208",
+    "5202": "room_5202",
+    "5211": "room_5211",
+    "5219": "room_5219",
+    "5301": "room_5301",
+    "5302": "room_5302",
+    "5303": "room_5303",
+    "5304": "room_5304",
+    "5306": "room_5306",
+    "5307": "room_5307",
+    "5308": "room_5308",
+    "sportzal": "room_sportzal",
+    "5309": "room_5309",
+    "5401": "room_5401",
+    "5408": "room_5408"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "entrance_main",
+        "x": 724.23,
+        "y": 623.31,
+        "floor": 1,
+        "type": "start",
+        "hint": "Центральный вход"
+      },
+      {
+        "id": "coridor_1f1",
+        "x": 430.97,
+        "y": 622.12,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_2f1",
+        "x": 292.07,
+        "y": 620.93,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5104",
+        "x": 289.69,
+        "y": 651.8,
+        "floor": 1,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5105A",
+        "x": 430.97,
+        "y": 650.62,
+        "floor": 1,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "coridor_3f1",
+        "x": 236.26,
+        "y": 620.93,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_4f1",
+        "x": 241.01,
+        "y": 476.09,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5101",
+        "x": 180.46,
+        "y": 474.9,
+        "floor": 1,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "coridor_5f1",
+        "x": 1173.01,
+        "y": 617.37,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5106",
+        "x": 1175.38,
+        "y": 648.24,
+        "floor": 1,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "coridor_6f1",
+        "x": 1279.86,
+        "y": 616.19,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5107",
+        "x": 1304.79,
+        "y": 648.24,
+        "floor": 1,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "coridor_7f1",
+        "x": 1277.49,
+        "y": 542.58,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5109",
+        "x": 1340.41,
+        "y": 540.2,
+        "floor": 1,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "coridor_f1",
+        "x": 799.02,
+        "y": 620.93,
+        "floor": 1,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "stairs_1",
+        "x": 794.27,
+        "y": 648.24,
+        "floor": 1,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_2",
+        "x": 224.39,
+        "y": 366.86,
+        "floor": 1,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_3",
+        "x": 1297.67,
+        "y": 368.05,
+        "floor": 1,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_1_f2",
+        "x": 830.52,
+        "y": 698.29,
+        "floor": 2,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "coridor_f2",
+        "x": 831.68,
+        "y": 669.29,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_1f2",
+        "x": 563.73,
+        "y": 672.77,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5206",
+        "x": 564.89,
+        "y": 702.93,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5209",
+        "x": 679.73,
+        "y": 554.46,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5204",
+        "x": 215.75,
+        "y": 707.57,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5201",
+        "x": 182.11,
+        "y": 426.86,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5208",
+        "x": 335.22,
+        "y": 385.1,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5202",
+        "x": 332.91,
+        "y": 453.54,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5211",
+        "x": 972.04,
+        "y": 401.34,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5219",
+        "x": 1393.1,
+        "y": 434.98,
+        "floor": 2,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "stairs_2_f2",
+        "x": 221.55,
+        "y": 402.5,
+        "floor": 2,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_3_f2",
+        "x": 1353.66,
+        "y": 395.54,
+        "floor": 2,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "coridor_2f2",
+        "x": 219.23,
+        "y": 672.77,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_3f2",
+        "x": 223.87,
+        "y": 428.02,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_4f2",
+        "x": 258.67,
+        "y": 429.18,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_5f2",
+        "x": 284.19,
+        "y": 387.42,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_6f2",
+        "x": 279.55,
+        "y": 453.54,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "stairs_4_f2",
+        "x": 298.11,
+        "y": 330.59,
+        "floor": 2,
+        "type": "stairs",
+        "hint": "Переход в 6 корпус"
+      },
+      {
+        "id": "coridor_7f2",
+        "x": 680.89,
+        "y": 668.13,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_8f2",
+        "x": 976.68,
+        "y": 663.49,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_9f2",
+        "x": 1367.58,
+        "y": 665.81,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_10f2",
+        "x": 1355.98,
+        "y": 436.14,
+        "floor": 2,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5301",
+        "x": 168.82,
+        "y": 440.74,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5302",
+        "x": 55.6,
+        "y": 602.48,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5303",
+        "x": 259.79,
+        "y": 603.49,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5304",
+        "x": 468.03,
+        "y": 602.48,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5306",
+        "x": 787.47,
+        "y": 604.5,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5307",
+        "x": 1124.09,
+        "y": 605.51,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5308",
+        "x": 1189.79,
+        "y": 603.49,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_sportzal",
+        "x": 1156.43,
+        "y": 399.29,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5309",
+        "x": 1222.14,
+        "y": 439.73,
+        "floor": 3,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "stairs_1_f3",
+        "x": 722.77,
+        "y": 604.5,
+        "floor": 3,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_3_f3",
+        "x": 1186.76,
+        "y": 346.73,
+        "floor": 3,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_2_f3",
+        "x": 201.16,
+        "y": 345.72,
+        "floor": 3,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "coridor_f3",
+        "x": 721.76,
+        "y": 576.2,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_2f3",
+        "x": 261.82,
+        "y": 573.16,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_1f3",
+        "x": 468.03,
+        "y": 577.21,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_3f3",
+        "x": 197.12,
+        "y": 573.16,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_4f3",
+        "x": 55.6,
+        "y": 577.21,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_5f3",
+        "x": 198.13,
+        "y": 442.76,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_6f3",
+        "x": 790.5,
+        "y": 577.21,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_7f3",
+        "x": 1124.09,
+        "y": 580.24,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_8f3",
+        "x": 1191.82,
+        "y": 577.21,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_9f3",
+        "x": 1189.79,
+        "y": 438.72,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_10f3",
+        "x": 1185.75,
+        "y": 400.3,
+        "floor": 3,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "stairs_3_f4",
+        "x": 205.73,
+        "y": 636.83,
+        "floor": 4,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "stairs_2_f4",
+        "x": 1210.59,
+        "y": 623.39,
+        "floor": 4,
+        "type": "stairs",
+        "hint": ""
+      },
+      {
+        "id": "coridor41",
+        "x": 206.76,
+        "y": 538.62,
+        "floor": 4,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor_42",
+        "x": 1209.56,
+        "y": 591.34,
+        "floor": 4,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "coridor43",
+        "x": 1204.39,
+        "y": 330.82,
+        "floor": 4,
+        "type": "junction",
+        "hint": ""
+      },
+      {
+        "id": "room_5401",
+        "x": 1237.47,
+        "y": 327.72,
+        "floor": 4,
+        "type": "room",
+        "hint": ""
+      },
+      {
+        "id": "room_5408",
+        "x": 172.65,
+        "y": 537.58,
+        "floor": 4,
+        "type": "room",
+        "hint": ""
+      }
+    ],
+    "edges": [
+      {
+        "from": "entrance_main",
+        "to": "coridor_1f1",
+        "weight": 293.26
+      },
+      {
+        "from": "coridor_1f1",
+        "to": "coridor_2f1",
+        "weight": 138.91
+      },
+      {
+        "from": "coridor_2f1",
+        "to": "coridor_3f1",
+        "weight": 55.81
+      },
+      {
+        "from": "coridor_3f1",
+        "to": "coridor_4f1",
+        "weight": 144.92
+      },
+      {
+        "from": "entrance_main",
+        "to": "coridor_5f1",
+        "weight": 448.82
+      },
+      {
+        "from": "coridor_5f1",
+        "to": "coridor_6f1",
+        "weight": 106.86
+      },
+      {
+        "from": "coridor_6f1",
+        "to": "coridor_7f1",
+        "weight": 73.65
+      },
+      {
+        "from": "coridor_4f1",
+        "to": "room_5101",
+        "weight": 60.56
+      },
+      {
+        "from": "coridor_2f1",
+        "to": "room_5104",
+        "weight": 30.96
+      },
+      {
+        "from": "coridor_1f1",
+        "to": "room_5105A",
+        "weight": 28.5
+      },
+      {
+        "from": "coridor_5f1",
+        "to": "room_5106",
+        "weight": 30.96
+      },
+      {
+        "from": "coridor_6f1",
+        "to": "room_5107",
+        "weight": 40.6
+      },
+      {
+        "from": "coridor_7f1",
+        "to": "room_5109",
+        "weight": 62.96
+      },
+      {
+        "from": "coridor_4f1",
+        "to": "stairs_2",
+        "weight": 110.49
+      },
+      {
+        "from": "entrance_main",
+        "to": "coridor_f1",
+        "weight": 74.83
+      },
+      {
+        "from": "coridor_f1",
+        "to": "stairs_1",
+        "weight": 27.72
+      },
+      {
+        "from": "coridor_7f1",
+        "to": "stairs_3",
+        "weight": 175.69
+      },
+      {
+        "from": "stairs_1_f2",
+        "to": "coridor_f2",
+        "weight": 29.02
+      },
+      {
+        "from": "coridor_f2",
+        "to": "coridor_7f2",
+        "weight": 150.79
+      },
+      {
+        "from": "coridor_7f2",
+        "to": "coridor_1f2",
+        "weight": 117.25
+      },
+      {
+        "from": "coridor_1f2",
+        "to": "room_5206",
+        "weight": 30.18
+      },
+      {
+        "from": "coridor_1f2",
+        "to": "coridor_2f2",
+        "weight": 344.5
+      },
+      {
+        "from": "coridor_2f2",
+        "to": "room_5204",
+        "weight": 34.97
+      },
+      {
+        "from": "coridor_2f2",
+        "to": "coridor_3f2",
+        "weight": 244.79
+      },
+      {
+        "from": "coridor_3f2",
+        "to": "room_5201",
+        "weight": 41.78
+      },
+      {
+        "from": "coridor_3f2",
+        "to": "stairs_2_f2",
+        "weight": 25.63
+      },
+      {
+        "from": "coridor_3f2",
+        "to": "coridor_4f2",
+        "weight": 34.82
+      },
+      {
+        "from": "coridor_4f2",
+        "to": "coridor_5f2",
+        "weight": 48.94
+      },
+      {
+        "from": "coridor_4f2",
+        "to": "coridor_6f2",
+        "weight": 32.08
+      },
+      {
+        "from": "coridor_6f2",
+        "to": "room_5202",
+        "weight": 53.36
+      },
+      {
+        "from": "coridor_5f2",
+        "to": "room_5208",
+        "weight": 51.08
+      },
+      {
+        "from": "coridor_5f2",
+        "to": "stairs_4_f2",
+        "weight": 58.51
+      },
+      {
+        "from": "coridor_7f2",
+        "to": "room_5209",
+        "weight": 113.68
+      },
+      {
+        "from": "coridor_f2",
+        "to": "coridor_8f2",
+        "weight": 145.12
+      },
+      {
+        "from": "coridor_8f2",
+        "to": "room_5211",
+        "weight": 262.19
+      },
+      {
+        "from": "coridor_8f2",
+        "to": "coridor_9f2",
+        "weight": 390.91
+      },
+      {
+        "from": "coridor_9f2",
+        "to": "coridor_10f2",
+        "weight": 229.96
+      },
+      {
+        "from": "coridor_10f2",
+        "to": "room_5219",
+        "weight": 37.14
+      },
+      {
+        "from": "coridor_10f2",
+        "to": "stairs_3_f2",
+        "weight": 40.67
+      },
+      {
+        "from": "stairs_1_f3",
+        "to": "coridor_f3",
+        "weight": 28.32
+      },
+      {
+        "from": "coridor_f3",
+        "to": "coridor_6f3",
+        "weight": 68.75
+      },
+      {
+        "from": "coridor_6f3",
+        "to": "coridor_7f3",
+        "weight": 333.6
+      },
+      {
+        "from": "coridor_6f3",
+        "to": "room_5306",
+        "weight": 27.46
+      },
+      {
+        "from": "coridor_7f3",
+        "to": "room_5307",
+        "weight": 25.27
+      },
+      {
+        "from": "coridor_7f3",
+        "to": "coridor_8f3",
+        "weight": 67.8
+      },
+      {
+        "from": "coridor_8f3",
+        "to": "room_5308",
+        "weight": 26.36
+      },
+      {
+        "from": "coridor_8f3",
+        "to": "coridor_9f3",
+        "weight": 138.5
+      },
+      {
+        "from": "coridor_9f3",
+        "to": "room_5309",
+        "weight": 32.37
+      },
+      {
+        "from": "coridor_9f3",
+        "to": "coridor_10f3",
+        "weight": 38.63
+      },
+      {
+        "from": "coridor_10f3",
+        "to": "room_sportzal",
+        "weight": 29.34
+      },
+      {
+        "from": "coridor_10f3",
+        "to": "stairs_3_f3",
+        "weight": 53.58
+      },
+      {
+        "from": "coridor_f3",
+        "to": "coridor_1f3",
+        "weight": 253.73
+      },
+      {
+        "from": "coridor_1f3",
+        "to": "room_5304",
+        "weight": 25.27
+      },
+      {
+        "from": "coridor_1f3",
+        "to": "coridor_2f3",
+        "weight": 206.25
+      },
+      {
+        "from": "coridor_2f3",
+        "to": "room_5303",
+        "weight": 30.4
+      },
+      {
+        "from": "coridor_2f3",
+        "to": "coridor_3f3",
+        "weight": 64.7
+      },
+      {
+        "from": "coridor_3f3",
+        "to": "coridor_4f3",
+        "weight": 141.58
+      },
+      {
+        "from": "coridor_4f3",
+        "to": "room_5302",
+        "weight": 25.27
+      },
+      {
+        "from": "coridor_3f3",
+        "to": "coridor_5f3",
+        "weight": 130.4
+      },
+      {
+        "from": "coridor_5f3",
+        "to": "room_5301",
+        "weight": 29.38
+      },
+      {
+        "from": "coridor_5f3",
+        "to": "stairs_2_f3",
+        "weight": 97.09
+      },
+      {
+        "from": "stairs_3_f4",
+        "to": "coridor41",
+        "weight": 98.22
+      },
+      {
+        "from": "coridor41",
+        "to": "room_5408",
+        "weight": 34.13
+      },
+      {
+        "from": "stairs_2_f4",
+        "to": "coridor_42",
+        "weight": 32.07
+      },
+      {
+        "from": "coridor_42",
+        "to": "coridor43",
+        "weight": 260.57
+      },
+      {
+        "from": "coridor43",
+        "to": "room_5401",
+        "weight": 33.22
+      },
+      {
+        "from": "stairs_1",
+        "to": "stairs_1_f2",
+        "weight": 50
+      },
+      {
+        "from": "stairs_2",
+        "to": "stairs_2_f2",
+        "weight": 50
+      },
+      {
+        "from": "stairs_3",
+        "to": "stairs_3_f2",
+        "weight": 50
+      },
+      {
+        "from": "stairs_1_f2",
+        "to": "stairs_1_f3",
+        "weight": 50
+      },
+      {
+        "from": "stairs_2_f2",
+        "to": "stairs_2_f3",
+        "weight": 50
+      },
+      {
+        "from": "stairs_3_f2",
+        "to": "stairs_3_f3",
+        "weight": 50
+      },
+      {
+        "from": "stairs_2_f3",
+        "to": "stairs_2_f4",
+        "weight": 50
+      },
+      {
+        "from": "stairs_3_f3",
+        "to": "stairs_3_f4",
+        "weight": 50
+      }
+    ]
+  },
+  "hints": {
+    "entrance_main": "Центральный вход",
+    "stairs_4_f2": "Переход в 6 корпус"
+  }
+}

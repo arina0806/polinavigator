@@ -1,0 +1,91 @@
+{
+  "image_size": {
+    "width": 1404,
+    "height": 795
+  },
+  "nodes": [
+    {
+      "id": "stairs_3_f4",
+      "x": 205.73,
+      "y": 636.83,
+      "floor": 4,
+      "type": "stairs",
+      "hint": ""
+    },
+    {
+      "id": "stairs_2_f4",
+      "x": 1210.59,
+      "y": 623.39,
+      "floor": 4,
+      "type": "stairs",
+      "hint": ""
+    },
+    {
+      "id": "coridor41",
+      "x": 206.76,
+      "y": 538.62,
+      "floor": 4,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "coridor_42",
+      "x": 1209.56,
+      "y": 591.34,
+      "floor": 4,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "coridor43",
+      "x": 1204.39,
+      "y": 330.82,
+      "floor": 4,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "room_5401",
+      "x": 1237.47,
+      "y": 327.72,
+      "floor": 4,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "room_5408",
+      "x": 172.65,
+      "y": 537.58,
+      "floor": 4,
+      "type": "room",
+      "hint": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "stairs_3_f4",
+      "to": "coridor41",
+      "weight": 98.22
+    },
+    {
+      "from": "coridor41",
+      "to": "room_5408",
+      "weight": 34.13
+    },
+    {
+      "from": "stairs_2_f4",
+      "to": "coridor_42",
+      "weight": 32.07
+    },
+    {
+      "from": "coridor_42",
+      "to": "coridor43",
+      "weight": 260.57
+    },
+    {
+      "from": "coridor43",
+      "to": "room_5401",
+      "weight": 33.22
+    }
+  ]
+}

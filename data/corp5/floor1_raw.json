@@ -1,0 +1,239 @@
+{
+  "image_size": {
+    "width": 1545,
+    "height": 913
+  },
+  "nodes": [
+    {
+      "id": "entrance_main",
+      "x": 724.23,
+      "y": 623.31,
+      "floor": 1,
+      "type": "start",
+      "hint": "Центральный вход"
+    },
+    {
+      "id": "coridor_1f1",
+      "x": 430.97,
+      "y": 622.12,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "coridor_2f1",
+      "x": 292.07,
+      "y": 620.93,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "room_5104",
+      "x": 289.69,
+      "y": 651.8,
+      "floor": 1,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "room_5105A",
+      "x": 430.97,
+      "y": 650.62,
+      "floor": 1,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "coridor_3f1",
+      "x": 236.26,
+      "y": 620.93,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "coridor_4f1",
+      "x": 241.01,
+      "y": 476.09,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "room_5101",
+      "x": 180.46,
+      "y": 474.9,
+      "floor": 1,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "coridor_5f1",
+      "x": 1173.01,
+      "y": 617.37,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "room_5106",
+      "x": 1175.38,
+      "y": 648.24,
+      "floor": 1,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "coridor_6f1",
+      "x": 1279.86,
+      "y": 616.19,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "room_5107",
+      "x": 1304.79,
+      "y": 648.24,
+      "floor": 1,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "coridor_7f1",
+      "x": 1277.49,
+      "y": 542.58,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "room_5109",
+      "x": 1340.41,
+      "y": 540.2,
+      "floor": 1,
+      "type": "room",
+      "hint": ""
+    },
+    {
+      "id": "coridor_f1",
+      "x": 799.02,
+      "y": 620.93,
+      "floor": 1,
+      "type": "junction",
+      "hint": ""
+    },
+    {
+      "id": "stairs_1",
+      "x": 794.27,
+      "y": 648.24,
+      "floor": 1,
+      "type": "stairs",
+      "hint": ""
+    },
+    {
+      "id": "stairs_2",
+      "x": 224.39,
+      "y": 366.86,
+      "floor": 1,
+      "type": "stairs",
+      "hint": ""
+    },
+    {
+      "id": "stairs_3",
+      "x": 1297.67,
+      "y": 368.05,
+      "floor": 1,
+      "type": "stairs",
+      "hint": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "entrance_main",
+      "to": "coridor_1f1",
+      "weight": 293.26
+    },
+    {
+      "from": "coridor_1f1",
+      "to": "coridor_2f1",
+      "weight": 138.91
+    },
+    {
+      "from": "coridor_2f1",
+      "to": "coridor_3f1",
+      "weight": 55.81
+    },
+    {
+      "from": "coridor_3f1",
+      "to": "coridor_4f1",
+      "weight": 144.92
+    },
+    {
+      "from": "entrance_main",
+      "to": "coridor_5f1",
+      "weight": 448.82
+    },
+    {
+      "from": "coridor_5f1",
+      "to": "coridor_6f1",
+      "weight": 106.86
+    },
+    {
+      "from": "coridor_6f1",
+      "to": "coridor_7f1",
+      "weight": 73.65
+    },
+    {
+      "from": "coridor_4f1",
+      "to": "room_5101",
+      "weight": 60.56
+    },
+    {
+      "from": "coridor_2f1",
+      "to": "room_5104",
+      "weight": 30.96
+    },
+    {
+      "from": "coridor_1f1",
+      "to": "room_5105A",
+      "weight": 28.5
+    },
+    {
+      "from": "coridor_5f1",
+      "to": "room_5106",
+      "weight": 30.96
+    },
+    {
+      "from": "coridor_6f1",
+      "to": "room_5107",
+      "weight": 40.6
+    },
+    {
+      "from": "coridor_7f1",
+      "to": "room_5109",
+      "weight": 62.96
+    },
+    {
+      "from": "coridor_4f1",
+      "to": "stairs_2",
+      "weight": 110.49
+    },
+    {
+      "from": "entrance_main",
+      "to": "coridor_f1",
+      "weight": 74.83
+    },
+    {
+      "from": "coridor_f1",
+      "to": "stairs_1",
+      "weight": 27.72
+    },
+    {
+      "from": "coridor_7f1",
+      "to": "stairs_3",
+      "weight": 175.69
+    }
+  ]
+}
