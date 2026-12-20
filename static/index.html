@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport = страница подстраивается под ширину телефона. Без этого на телефоне будет ужас -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПолиНавигатор СВГУ</title>
+  <!-- Фавикон: значок вкладки браузера. Файлы favicon.ico / favicon.png
+       лежат РЯДОМ с index.html (корень проекта) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
+  <header>
+    <h1>🧭 ПолиНавигатор СВГУ</h1>
+    <p>Корпус №5 — найди свою аудиторию</p>
+  </header>
+
+  <main>
+    <!-- МЕСТО №1: карта этажа (оцифрованный SVG, Этап 6Р) + слой SVG для линии маршрута -->
+    <div id="map-container">
+      <div id="map-wrap">
+        <img id="floor-img" src="img/floor1.svg" alt="План этажа">
+        <svg id="route-svg"></svg>
+      </div>
+    </div>
+    <div id="floor-buttons"><!-- кнопки этажей появятся сами --></div>
+    <!-- 3D-вид: наклон плана, как голографическая плита (Этап 6Р) -->
+    <div id="tilt-row">
+      <button id="tilt-btn" type="button">⟲ 3D-вид</button>
+    </div>
+
+    <!-- МЕСТО №2: выбор аудитории ИЗ СПИСКА (вместо ввода) + кнопка.
+         Список options заполняется из массива ROOMS в app.js -->
+    <div id="controls">
+      <select id="room-input">
+        <option value="" selected>Выберите аудиторию…</option>
+      </select>
+      <button id="route-btn">Построить маршрут ➜</button>
+    </div>
+
+    <!-- МЕСТО №3: итог маршрута (этажи, шаги). Подсказки от Арины не используем -->
+    <div id="route-info"></div>
+
+    <!-- МЕСТО №4: сообщения об ошибках -->
+    <div id="error"></div>
+
+    <!-- МЕСТО №5: QR-код (Этап 7) — ОДИН на весь сайт, ведёт на главную
+         страницу ПолиНавигатора. Генерируется в app.js из SITE_URL -->
+    <div id="qr-box"></div>
+  </main>
+
+  <script src="js/qrcode.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
