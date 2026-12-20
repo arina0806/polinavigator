@@ -2,6 +2,7 @@ import json
 import networkx as nx
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 import os
 
 app = FastAPI(title="ПолиНавигатор API")
@@ -116,7 +117,7 @@ def build_route(building_key: str, room_number: str):
 
 # === API-эндпоинты ===
 
-@app.get("/")
+@app.get("/api/service")
 async def root():
     return {
         "service": "ПолиНавигатор API",
@@ -161,6 +162,9 @@ async def get_map_info(building: str):
         "image_height": img.get('height', 913),
         "rooms_count": len(data['rooms'])
     }
+# Раздача статических файлов (фронтенд Арсения)
+app.mount("/", StaticFiles(directory="static", html=True), name="static")
+
 if __name__ == "__main__":
     import uvicorn
 
